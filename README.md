@@ -1,4 +1,4 @@
-sreecharan. forward deployed engineer intern at [manuscripts](https://manuscripts.co.in). cse '27, rgukt.
+sreecharan. cse '27, rgukt.
 
 [UniZ](https://uniz.rguktong.in) — campus exam-cell, attendance and admin platform for RGUKT Ongole.
 [ABC Chess](https://abcchess.org) — 9-month internship building the school chess LMS; I still maintain it.
