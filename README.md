@@ -1,10 +1,14 @@
-sreecharan. cse '27, rgukt.
+SreeCharan Desu — software engineer building backend systems, developer tools, and full-stack web apps (B.Tech CS, RGUKT Ongole).
 
-[UniZ](https://uniz.rguktong.in) — campus exam-cell, attendance and admin platform for RGUKT Ongole.
-[ABC Chess](https://abcchess.org) — 9-month internship building the school chess LMS; I still maintain it.
-[promptimizer](https://github.com/sreecharan-desu/promptimizer) — OpenAI-compatible router that picks a cheaper model per request and caches prompts.
-[hrms-backend](https://github.com/sreecharan-desu/hrms-backend) — FastAPI HR API for auth, employees, attendance, leave, and reports.
+**Selected work**
 
-13 merged prs across [mozilla/fxa](https://github.com/mozilla/fxa/pulls?q=is%3Apr+is%3Amerged+author%3Asreecharan-desu), [apache airflow](https://github.com/apache/airflow/pulls?q=is%3Apr+is%3Amerged+author%3Asreecharan-desu), [cal.com](https://github.com/calcom/cal.diy/pulls?q=is%3Apr+is%3Amerged+author%3Asreecharan-desu), [brave](https://github.com/brave/brave-search-mcp-server/pulls?q=is%3Apr+is%3Amerged+author%3Asreecharan-desu), [oppia](https://github.com/oppia/oppia/pulls?q=is%3Apr+is%3Amerged+author%3Asreecharan-desu) and [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre/pull/3240).
+- [promptimizer](https://github.com/sreecharan-desu/promptimizer) — OpenAI-compatible router that classifies each request, picks a cheaper model, and caches prompts.
+- [yuzu](https://github.com/sreecharan-desu/yuzu) — Native macOS menu bar app for converting, editing, and acting on files at the pointer.
+- [hrms-backend](https://github.com/sreecharan-desu/hrms-backend) — FastAPI HR API for auth, employees, attendance, leave, and reports.
+- [arthik](https://github.com/sreecharan-desu/arthik) — FastAPI and LangGraph backend for hotel search, ranking, bookings, and PayU payments.
+- [uidai-analytics-engine](https://github.com/sreecharan-desu/uidai-analytics-engine) — Monthly ETL for UIDAI enrolment and update data, served to Power BI.
+- [uniz-master](https://github.com/uniz-rguktong/uniz-master) — Campus exam-cell, attendance, and admin platform for RGUKT Ongole.
 
-[sreecharandesu.in](https://sreecharandesu.in)
+Merged pull requests in [Apache Airflow](https://github.com/apache/airflow), [Mozilla](https://github.com/mozilla/fxa), [Brave](https://github.com/brave/brave-search-mcp-server), [Oppia](https://github.com/oppia/oppia), [Cal.com](https://github.com/calcom/cal.diy), and [OpenSRE](https://github.com/Tracer-Cloud/opensre).
+
+[sreecharandesu.in](https://sreecharandesu.in) · [X](https://x.com/sreecharantwts) · [LinkedIn](https://linkedin.com/in/sreecharan-desu) · [sreecharan309@gmail.com](mailto:sreecharan309@gmail.com)
