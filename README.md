@@ -7,7 +7,7 @@ SreeCharan Desu — software engineer building backend systems, developer tools,
 - [hrms-backend](https://github.com/sreecharan-desu/hrms-backend) — FastAPI HR API for auth, employees, attendance, leave, and reports.
 - [arthik](https://github.com/sreecharan-desu/arthik) — FastAPI and LangGraph backend for hotel search, ranking, bookings, and PayU payments.
 - [uidai-analytics-engine](https://github.com/sreecharan-desu/uidai-analytics-engine) — Monthly ETL for UIDAI enrolment and update data, served to Power BI.
-- [uniz-master](https://github.com/uniz-rguktong/uniz-master) — Campus exam-cell, attendance, and admin platform for RGUKT Ongole.
+- [pomelo](https://github.com/unizhq/pomelo) — Campus exam-cell, attendance, and admin platform for RGUKT Ongole.
 
 Merged pull requests in [Apache Airflow](https://github.com/apache/airflow), [Mozilla](https://github.com/mozilla/fxa), [Brave](https://github.com/brave/brave-search-mcp-server), [Oppia](https://github.com/oppia/oppia), [Cal.com](https://github.com/calcom/cal.diy), and [OpenSRE](https://github.com/Tracer-Cloud/opensre).
 
